@@ -1,5 +1,3 @@
-# Default Configuration
-
 ```js
 {
    tokens: {
