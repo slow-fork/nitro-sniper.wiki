@@ -1,6 +1,5 @@
 ## Repl.it (recommended)
-
-- https://replit.com/@slowfork/nitro-sniper
+https://replit.com/@slowfork/nitro-sniper
 
 - Visit the [dashboard](https://replit.com/~)
 - Click the `New Repl` button as seen below.<br/>
