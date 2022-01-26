@@ -8,7 +8,7 @@
    ![Image](https://media.wtf/63105027)
 
 - Paste the following inside the box:<br/>
-   `https://github.com/slow/nitro-sniper`
+   `https://github.com/slow-fork/nitro-sniper`
 
 - After the process completes, visit the environment variables tab.<br/>
    ![Image](https://media.wtf/52361997)
@@ -28,7 +28,7 @@
 
 ## Local
 - Make sure [Node v14+](https://nodejs.org/en/) is installed on your system and open a command prompt/terminal.
-- Run `git clone https://github.com/slow/nitro-sniper nitro-sniper`
+- Run `git clone https://github.com/slow-fork/nitro-sniper nitro-sniper`
 - Run `cd nitro-sniper`
 - Run `npm install`
 - Edit the .env file.
